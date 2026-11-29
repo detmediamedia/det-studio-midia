@@ -1,0 +1,467 @@
+{
+  "slug": "05-tres-sinais-reels-morto",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Três sinais de um Reels *morto*",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "dark abstract lines motion",
+    "pixabay": {
+      "id": 27797,
+      "autor": "FreeCreativeStuff",
+      "url": "https://pixabay.com/videos/id-27797/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/05-tres-sinais-reels-morto/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "Sinal 1",
+      "cenas": [
+        {
+          "fala": "[excited] 3 sinais de que seu Reels morreu.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "3 sinais de que seu Reels *morreu*."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "3",
+              "inicio": 0.184,
+              "fim": 0.232
+            },
+            {
+              "w": "sinais",
+              "inicio": 0.296,
+              "fim": 0.712
+            },
+            {
+              "w": "de",
+              "inicio": 0.739,
+              "fim": 0.792
+            },
+            {
+              "w": "que",
+              "inicio": 0.832,
+              "fim": 0.952
+            },
+            {
+              "w": "seu",
+              "inicio": 1.012,
+              "fim": 1.192
+            },
+            {
+              "w": "Reels",
+              "inicio": 1.272,
+              "fim": 1.672
+            },
+            {
+              "w": "morreu.",
+              "inicio": 1.732,
+              "fim": 2.352
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Primeiro: o gancho aparece depois do segundo dois.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "fast scrolling smartphone thumb",
+              "pixabay": {
+                "id": 211636,
+                "autor": "u_xhp5h45w73",
+                "url": "https://pixabay.com/videos/id-211636/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/05-tres-sinais-reels-morto/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "sinal 1",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Primeiro:",
+              "inicio": 2.822,
+              "fim": 3.112
+            },
+            {
+              "w": "o",
+              "inicio": 3.272,
+              "fim": 3.432
+            },
+            {
+              "w": "gancho",
+              "inicio": 3.492,
+              "fim": 3.752
+            },
+            {
+              "w": "aparece",
+              "inicio": 3.805,
+              "fim": 4.232
+            },
+            {
+              "w": "depois",
+              "inicio": 4.301,
+              "fim": 4.712
+            },
+            {
+              "w": "do",
+              "inicio": 4.739,
+              "fim": 4.792
+            },
+            {
+              "w": "segundo",
+              "inicio": 4.862,
+              "fim": 5.352
+            },
+            {
+              "w": "dois.",
+              "inicio": 5.432,
+              "fim": 5.832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Sinal 2",
+      "cenas": [
+        {
+          "fala": "[confident] Segundo: a legenda repete o vídeo palavra por palavra.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Legenda igual ao vídeo.",
+            "troca": "Legenda que soma."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Segundo:",
+              "inicio": 6.499,
+              "fim": 6.879
+            },
+            {
+              "w": "a",
+              "inicio": 7.039,
+              "fim": 7.199
+            },
+            {
+              "w": "legenda",
+              "inicio": 7.259,
+              "fim": 7.679
+            },
+            {
+              "w": "repete",
+              "inicio": 7.739,
+              "fim": 8.159
+            },
+            {
+              "w": "o",
+              "inicio": 8.199,
+              "fim": 8.239
+            },
+            {
+              "w": "vídeo",
+              "inicio": 8.306,
+              "fim": 8.639
+            },
+            {
+              "w": "palavra",
+              "inicio": 8.699,
+              "fim": 9.119
+            },
+            {
+              "w": "por",
+              "inicio": 9.159,
+              "fim": 9.279
+            },
+            {
+              "w": "palavra.",
+              "inicio": 9.349,
+              "fim": 10.119
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Sinal 3",
+      "cenas": [
+        {
+          "fala": "[confident] O terceiro é o mais comum.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "O terceiro é o mais *comum*.",
+            "sub": "sinal 3"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "O",
+              "inicio": 10.567,
+              "fim": 10.591
+            },
+            {
+              "w": "terceiro",
+              "inicio": 10.603,
+              "fim": 10.879
+            },
+            {
+              "w": "é",
+              "inicio": 10.999,
+              "fim": 11.119
+            },
+            {
+              "w": "o",
+              "inicio": 11.159,
+              "fim": 11.199
+            },
+            {
+              "w": "mais",
+              "inicio": 11.247,
+              "fim": 11.439
+            },
+            {
+              "w": "comum.",
+              "inicio": 11.499,
+              "fim": 12.119
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Terceiro: você posta e some na primeira hora.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "smartphone notifications hand",
+              "pixabay": {
+                "id": 83870,
+                "autor": "SYG_Anime",
+                "url": "https://pixabay.com/videos/id-83870/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/05-tres-sinais-reels-morto/cena-05.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "primeira hora",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Terceiro:",
+              "inicio": 12.529,
+              "fim": 13.119
+            },
+            {
+              "w": "você",
+              "inicio": 13.183,
+              "fim": 13.439
+            },
+            {
+              "w": "posta",
+              "inicio": 13.519,
+              "fim": 13.919
+            },
+            {
+              "w": "e",
+              "inicio": 14.039,
+              "fim": 14.159
+            },
+            {
+              "w": "some",
+              "inicio": 14.239,
+              "fim": 14.559
+            },
+            {
+              "w": "na",
+              "inicio": 14.612,
+              "fim": 14.719
+            },
+            {
+              "w": "primeira",
+              "inicio": 14.772,
+              "fim": 15.199
+            },
+            {
+              "w": "hora.",
+              "inicio": 15.247,
+              "fim": 15.519
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O conserto",
+      "cenas": [
+        {
+          "fala": "[confident] Gancho cedo. Legenda que soma. Você presente.",
+          "bloco": {
+            "tipo": "cartoes",
+            "itens": [
+              {
+                "icone": "Timer",
+                "titulo": "Gancho cedo",
+                "linha": "Na tela antes de dois segundos."
+              },
+              {
+                "icone": "Type",
+                "titulo": "Legenda que soma",
+                "linha": "Diz o que o vídeo não disse."
+              },
+              {
+                "icone": "MessageCircle",
+                "titulo": "Você presente",
+                "linha": "Respondendo na primeira hora."
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Gancho",
+              "inicio": 16.441,
+              "fim": 16.641
+            },
+            {
+              "w": "cedo.",
+              "inicio": 16.721,
+              "fim": 17.121
+            },
+            {
+              "w": "Legenda",
+              "inicio": 17.221,
+              "fim": 17.761
+            },
+            {
+              "w": "que",
+              "inicio": 17.781,
+              "fim": 17.841
+            },
+            {
+              "w": "soma.",
+              "inicio": 17.937,
+              "fim": 18.322
+            },
+            {
+              "w": "Você",
+              "inicio": 18.433,
+              "fim": 18.881
+            },
+            {
+              "w": "presente.",
+              "inicio": 18.943,
+              "fim": 19.521
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Agora você sabe por que ele morreu. Qual você comete? Comenta o número.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Comenta 1, 2 ou 3",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "Check",
+                "rotulo": "confere os três"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Agora",
+              "inicio": 20.054,
+              "fim": 20.241
+            },
+            {
+              "w": "você",
+              "inicio": 20.289,
+              "fim": 20.481
+            },
+            {
+              "w": "sabe",
+              "inicio": 20.545,
+              "fim": 20.801
+            },
+            {
+              "w": "por",
+              "inicio": 20.881,
+              "fim": 21.121
+            },
+            {
+              "w": "que",
+              "inicio": 21.161,
+              "fim": 21.281
+            },
+            {
+              "w": "ele",
+              "inicio": 21.321,
+              "fim": 21.441
+            },
+            {
+              "w": "morreu.",
+              "inicio": 21.481,
+              "fim": 21.841
+            },
+            {
+              "w": "Qual",
+              "inicio": 21.985,
+              "fim": 22.561
+            },
+            {
+              "w": "você",
+              "inicio": 22.609,
+              "fim": 22.801
+            },
+            {
+              "w": "comete?",
+              "inicio": 22.861,
+              "fim": 23.361
+            },
+            {
+              "w": "Comenta",
+              "inicio": 23.461,
+              "fim": 24.001
+            },
+            {
+              "w": "o",
+              "inicio": 24.041,
+              "fim": 24.081
+            },
+            {
+              "w": "número.",
+              "inicio": 24.138,
+              "fim": 24.561
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "3 sinais de que seu Reels morreu.\n\n1. O gancho aparece depois do segundo dois.\n2. A legenda repete o vídeo palavra por palavra.\n3. Você posta e some na primeira hora.\n\nQual você comete? Comenta o número.",
+  "hashtags": [
+    "#reels",
+    "#dicasdeinstagram",
+    "#marketingorganico",
+    "#criadordeconteudo",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/05-tres-sinais-reels-morto/narracao.mp3",
+    "duracao": 24.64
+  }
+}

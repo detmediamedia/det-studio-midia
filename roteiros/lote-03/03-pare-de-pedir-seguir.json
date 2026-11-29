@@ -1,0 +1,449 @@
+{
+  "slug": "03-pare-de-pedir-seguir",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Peça *comentário*, não seguidor",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "dark smoke slow motion black background",
+    "pixabay": {
+      "id": 283533,
+      "autor": "BlenderTimer",
+      "url": "https://pixabay.com/videos/id-283533/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/03-pare-de-pedir-seguir/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "O pedido",
+      "cenas": [
+        {
+          "fala": "[excited] PARE de pedir para seguirem você!",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "*PARE* de pedir para seguirem você!"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "PARE",
+              "inicio": 0.072,
+              "fim": 0.32
+            },
+            {
+              "w": "de",
+              "inicio": 0.347,
+              "fim": 0.4
+            },
+            {
+              "w": "pedir",
+              "inicio": 0.46,
+              "fim": 0.8
+            },
+            {
+              "w": "para",
+              "inicio": 0.848,
+              "fim": 1.04
+            },
+            {
+              "w": "seguirem",
+              "inicio": 1.12,
+              "fim": 1.72
+            },
+            {
+              "w": "você!",
+              "inicio": 1.76,
+              "fim": 2
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Ninguém segue porque você pediu. Segue porque quer mais.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Me segue para mais.",
+            "troca": "Me dá um motivo."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Ninguém",
+              "inicio": 2.47,
+              "fim": 2.72
+            },
+            {
+              "w": "segue",
+              "inicio": 2.8,
+              "fim": 3.2
+            },
+            {
+              "w": "porque",
+              "inicio": 3.234,
+              "fim": 3.44
+            },
+            {
+              "w": "você",
+              "inicio": 3.488,
+              "fim": 3.68
+            },
+            {
+              "w": "pediu.",
+              "inicio": 3.74,
+              "fim": 4.44
+            },
+            {
+              "w": "Segue",
+              "inicio": 4.53,
+              "fim": 4.88
+            },
+            {
+              "w": "porque",
+              "inicio": 4.937,
+              "fim": 5.28
+            },
+            {
+              "w": "quer",
+              "inicio": 5.328,
+              "fim": 5.52
+            },
+            {
+              "w": "mais.",
+              "inicio": 5.6,
+              "fim": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Cedo demais",
+      "cenas": [
+        {
+          "fala": "[confident] Pedir seguidor é pedir demais cedo demais. Primeiro, ganhe a conversa.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "person scrolling phone on couch",
+              "pixabay": {
+                "id": 61298,
+                "autor": "Engin_Akyurt",
+                "url": "https://pixabay.com/videos/id-61298/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/03-pare-de-pedir-seguir/cena-03.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "cedo demais",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Pedir",
+              "inicio": 6.522,
+              "fim": 6.722
+            },
+            {
+              "w": "seguidor",
+              "inicio": 6.782,
+              "fim": 7.202
+            },
+            {
+              "w": "é",
+              "inicio": 7.362,
+              "fim": 7.522
+            },
+            {
+              "w": "pedir",
+              "inicio": 7.582,
+              "fim": 7.922
+            },
+            {
+              "w": "demais",
+              "inicio": 8.002,
+              "fim": 8.482
+            },
+            {
+              "w": "cedo",
+              "inicio": 8.682,
+              "fim": 9.122
+            },
+            {
+              "w": "demais.",
+              "inicio": 9.162,
+              "fim": 9.962
+            },
+            {
+              "w": "Primeiro,",
+              "inicio": 10.022,
+              "fim": 10.642
+            },
+            {
+              "w": "ganhe",
+              "inicio": 10.702,
+              "fim": 10.962
+            },
+            {
+              "w": "a",
+              "inicio": 11.082,
+              "fim": 11.202
+            },
+            {
+              "w": "conversa.",
+              "inicio": 11.232,
+              "fim": 11.602
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "A inversão",
+      "cenas": [
+        {
+          "fala": "[confident] Agora inverte.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Agora *inverte*.",
+            "sub": "o pedido"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Agora",
+              "inicio": 12.202,
+              "fim": 12.322
+            },
+            {
+              "w": "inverte.",
+              "inicio": 12.375,
+              "fim": 13.122
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Peça uma resposta. Uma opinião. Uma palavra nos comentários.",
+          "bloco": {
+            "tipo": "icones",
+            "itens": [
+              {
+                "icone": "MessageCircle",
+                "rotulo": "resposta"
+              },
+              {
+                "icone": "MessageCircleQuestion",
+                "rotulo": "opinião"
+              },
+              {
+                "icone": "Type",
+                "rotulo": "uma palavra"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Peça",
+              "inicio": 13.429,
+              "fim": 13.602
+            },
+            {
+              "w": "uma",
+              "inicio": 13.642,
+              "fim": 13.762
+            },
+            {
+              "w": "resposta.",
+              "inicio": 13.824,
+              "fim": 14.522
+            },
+            {
+              "w": "Uma",
+              "inicio": 14.572,
+              "fim": 14.722
+            },
+            {
+              "w": "opinião.",
+              "inicio": 14.749,
+              "fim": 15.402
+            },
+            {
+              "w": "Uma",
+              "inicio": 15.452,
+              "fim": 15.602
+            },
+            {
+              "w": "palavra",
+              "inicio": 15.682,
+              "fim": 16.242
+            },
+            {
+              "w": "nos",
+              "inicio": 16.282,
+              "fim": 16.402
+            },
+            {
+              "w": "comentários.",
+              "inicio": 16.448,
+              "fim": 17.202
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O caminho",
+      "cenas": [
+        {
+          "fala": "[confident] Quem comenta volta. E quem volta, segue.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "typing message smartphone close up",
+              "pixabay": {
+                "id": 387303,
+                "autor": "raitton",
+                "url": "https://pixabay.com/videos/id-387303/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/03-pare-de-pedir-seguir/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "volta",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Quem",
+              "inicio": 17.669,
+              "fim": 17.762
+            },
+            {
+              "w": "comenta",
+              "inicio": 17.822,
+              "fim": 18.242
+            },
+            {
+              "w": "volta.",
+              "inicio": 18.335,
+              "fim": 19.002
+            },
+            {
+              "w": "E",
+              "inicio": 19.102,
+              "fim": 19.202
+            },
+            {
+              "w": "quem",
+              "inicio": 19.234,
+              "fim": 19.362
+            },
+            {
+              "w": "volta,",
+              "inicio": 19.429,
+              "fim": 19.842
+            },
+            {
+              "w": "segue.",
+              "inicio": 19.935,
+              "fim": 20.682
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Por isso pare de pedir para seguirem. Concorda ou vai discutir?",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Concorda? Comenta",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "UserPlus",
+                "rotulo": "sem pedir"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Por",
+              "inicio": 21.027,
+              "fim": 21.042
+            },
+            {
+              "w": "isso",
+              "inicio": 21.09,
+              "fim": 21.282
+            },
+            {
+              "w": "pare",
+              "inicio": 21.362,
+              "fim": 21.682
+            },
+            {
+              "w": "de",
+              "inicio": 21.709,
+              "fim": 21.762
+            },
+            {
+              "w": "pedir",
+              "inicio": 21.822,
+              "fim": 22.162
+            },
+            {
+              "w": "para",
+              "inicio": 22.21,
+              "fim": 22.402
+            },
+            {
+              "w": "seguirem.",
+              "inicio": 22.462,
+              "fim": 23.242
+            },
+            {
+              "w": "Concorda",
+              "inicio": 23.287,
+              "fim": 23.682
+            },
+            {
+              "w": "ou",
+              "inicio": 23.789,
+              "fim": 24.002
+            },
+            {
+              "w": "vai",
+              "inicio": 24.042,
+              "fim": 24.162
+            },
+            {
+              "w": "discutir?",
+              "inicio": 24.21,
+              "fim": 25.042
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "PARE de pedir para seguirem você!\n\nNinguém segue porque você pediu. Segue porque quer mais. Pedir seguidor é pedir demais, cedo demais.\n\nInverte: peça uma resposta, uma opinião, uma palavra nos comentários. Quem comenta volta. E quem volta, segue.\n\nConcorda ou vai discutir?",
+  "hashtags": [
+    "#engajamento",
+    "#instagram",
+    "#marketingorganico",
+    "#criadordeconteudo",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/03-pare-de-pedir-seguir/narracao.mp3",
+    "duracao": 25.04
+  }
+}

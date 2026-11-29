@@ -1,0 +1,500 @@
+{
+  "slug": "01-numeros-reais",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Os números *reais* da nossa conta",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "dark city lights bokeh night",
+    "pixabay": {
+      "id": 88803,
+      "autor": "Engin_Akyurt",
+      "url": "https://pixabay.com/videos/id-88803/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/01-numeros-reais/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "O placar",
+      "cenas": [
+        {
+          "fala": "[excited] Nosso primeiro Reels: 259 views. Depois, 8.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Nosso primeiro Reels: *259* views. Depois, 8."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Nosso",
+              "inicio": 0.204,
+              "fim": 0.32
+            },
+            {
+              "w": "primeiro",
+              "inicio": 0.373,
+              "fim": 0.8
+            },
+            {
+              "w": "Reels:",
+              "inicio": 0.88,
+              "fim": 1.36
+            },
+            {
+              "w": "259",
+              "inicio": 1.68,
+              "fim": 3.12
+            },
+            {
+              "w": "views.",
+              "inicio": 3.187,
+              "fim": 3.72
+            },
+            {
+              "w": "Depois,",
+              "inicio": 3.77,
+              "fim": 4.24
+            },
+            {
+              "w": "8.",
+              "inicio": 4.48,
+              "fim": 4.88
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Os seguintes ficaram entre 8 e 46. Sem anúncio. Sem filtro.",
+          "bloco": {
+            "tipo": "terminal",
+            "titulo": "~/det-media/reels",
+            "linhas": [
+              {
+                "prefixo": ">",
+                "texto": "reels 01: 259 views"
+              },
+              {
+                "prefixo": "→",
+                "texto": "seguintes: 8 a 46"
+              },
+              {
+                "prefixo": "✓",
+                "texto": "sem anúncio"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Os",
+              "inicio": 5.347,
+              "fim": 5.36
+            },
+            {
+              "w": "seguintes",
+              "inicio": 5.4,
+              "fim": 5.84
+            },
+            {
+              "w": "ficaram",
+              "inicio": 5.88,
+              "fim": 6.24
+            },
+            {
+              "w": "entre",
+              "inicio": 6.293,
+              "fim": 6.56
+            },
+            {
+              "w": "8",
+              "inicio": 6.72,
+              "fim": 6.96
+            },
+            {
+              "w": "e",
+              "inicio": 7,
+              "fim": 7.04
+            },
+            {
+              "w": "46.",
+              "inicio": 7.12,
+              "fim": 7.92
+            },
+            {
+              "w": "Sem",
+              "inicio": 8.06,
+              "fim": 8.48
+            },
+            {
+              "w": "anúncio.",
+              "inicio": 8.533,
+              "fim": 9.24
+            },
+            {
+              "w": "Sem",
+              "inicio": 9.31,
+              "fim": 9.52
+            },
+            {
+              "w": "filtro.",
+              "inicio": 9.577,
+              "fim": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O motivo",
+      "cenas": [
+        {
+          "fala": "[confident] A gente explicava bem. Mas ninguém parava o dedo.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "fast scrolling smartphone thumb",
+              "pixabay": {
+                "id": 204527,
+                "autor": "conte_public",
+                "url": "https://pixabay.com/videos/id-204527/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/01-numeros-reais/cena-03.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "o dedo passou",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "A",
+              "inicio": 10.39,
+              "fim": 10.4
+            },
+            {
+              "w": "gente",
+              "inicio": 10.453,
+              "fim": 10.72
+            },
+            {
+              "w": "explicava",
+              "inicio": 10.777,
+              "fim": 11.36
+            },
+            {
+              "w": "bem.",
+              "inicio": 11.42,
+              "fim": 11.92
+            },
+            {
+              "w": "Mas",
+              "inicio": 12,
+              "fim": 12.24
+            },
+            {
+              "w": "ninguém",
+              "inicio": 12.28,
+              "fim": 12.56
+            },
+            {
+              "w": "parava",
+              "inicio": 12.6,
+              "fim": 12.88
+            },
+            {
+              "w": "o",
+              "inicio": 12.92,
+              "fim": 12.96
+            },
+            {
+              "w": "dedo.",
+              "inicio": 13.02,
+              "fim": 13.281
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "A virada",
+      "cenas": [
+        {
+          "fala": "[confident] Então a gente mudou tudo.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Então a gente mudou *tudo*.",
+            "sub": "a partir de hoje"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Então",
+              "inicio": 13.97,
+              "fim": 14.08
+            },
+            {
+              "w": "a",
+              "inicio": 14.16,
+              "fim": 14.24
+            },
+            {
+              "w": "gente",
+              "inicio": 14.293,
+              "fim": 14.56
+            },
+            {
+              "w": "mudou",
+              "inicio": 14.62,
+              "fim": 14.88
+            },
+            {
+              "w": "tudo.",
+              "inicio": 14.976,
+              "fim": 15.76
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Gancho com atrito. Vídeo mais curto. Fim que pede conversa.",
+          "bloco": {
+            "tipo": "cartoes",
+            "itens": [
+              {
+                "icone": "Zap",
+                "titulo": "Gancho com atrito",
+                "linha": "Para o dedo no primeiro segundo."
+              },
+              {
+                "icone": "Timer",
+                "titulo": "Mais curto",
+                "linha": "Vinte a trinta segundos."
+              },
+              {
+                "icone": "MessageCircle",
+                "titulo": "Pede conversa",
+                "linha": "Fecha com uma pergunta."
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Gancho",
+              "inicio": 15.97,
+              "fim": 16.16
+            },
+            {
+              "w": "com",
+              "inicio": 16.2,
+              "fim": 16.32
+            },
+            {
+              "w": "atrito.",
+              "inicio": 16.38,
+              "fim": 17.04
+            },
+            {
+              "w": "Vídeo",
+              "inicio": 17.12,
+              "fim": 17.44
+            },
+            {
+              "w": "mais",
+              "inicio": 17.472,
+              "fim": 17.6
+            },
+            {
+              "w": "curto.",
+              "inicio": 17.66,
+              "fim": 18.08
+            },
+            {
+              "w": "Fim",
+              "inicio": 18.28,
+              "fim": 18.64
+            },
+            {
+              "w": "que",
+              "inicio": 18.66,
+              "fim": 18.72
+            },
+            {
+              "w": "pede",
+              "inicio": 18.82,
+              "fim": 19.36
+            },
+            {
+              "w": "conversa.",
+              "inicio": 19.39,
+              "fim": 19.76
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Daqui para frente",
+      "cenas": [
+        {
+          "fala": "[confident] E vamos mostrar cada número. Bom ou ruim.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "analytics dashboard laptop screen",
+              "pixabay": {
+                "id": 1058,
+                "autor": "Coverr-Free-Footage",
+                "url": "https://pixabay.com/videos/id-1058/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/01-numeros-reais/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "sem filtro",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "E",
+              "inicio": 20.146,
+              "fim": 20.166
+            },
+            {
+              "w": "vamos",
+              "inicio": 20.219,
+              "fim": 20.486
+            },
+            {
+              "w": "mostrar",
+              "inicio": 20.546,
+              "fim": 20.966
+            },
+            {
+              "w": "cada",
+              "inicio": 21.046,
+              "fim": 21.366
+            },
+            {
+              "w": "número.",
+              "inicio": 21.423,
+              "fim": 22.046
+            },
+            {
+              "w": "Bom",
+              "inicio": 22.116,
+              "fim": 22.326
+            },
+            {
+              "w": "ou",
+              "inicio": 22.433,
+              "fim": 22.646
+            },
+            {
+              "w": "ruim.",
+              "inicio": 22.699,
+              "fim": 23.286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Esse é o placar real. Qual foi o seu pior número? Comenta.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Comenta seu número",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "MessageCircle",
+                "rotulo": "seu pior número"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Esse",
+              "inicio": 23.966,
+              "fim": 24.086
+            },
+            {
+              "w": "é",
+              "inicio": 24.126,
+              "fim": 24.166
+            },
+            {
+              "w": "o",
+              "inicio": 24.206,
+              "fim": 24.246
+            },
+            {
+              "w": "placar",
+              "inicio": 24.31,
+              "fim": 24.726
+            },
+            {
+              "w": "real.",
+              "inicio": 24.806,
+              "fim": 25.486
+            },
+            {
+              "w": "Qual",
+              "inicio": 25.558,
+              "fim": 25.846
+            },
+            {
+              "w": "foi",
+              "inicio": 25.906,
+              "fim": 26.086
+            },
+            {
+              "w": "o",
+              "inicio": 26.166,
+              "fim": 26.246
+            },
+            {
+              "w": "seu",
+              "inicio": 26.286,
+              "fim": 26.406
+            },
+            {
+              "w": "pior",
+              "inicio": 26.486,
+              "fim": 26.886
+            },
+            {
+              "w": "número?",
+              "inicio": 26.943,
+              "fim": 27.566
+            },
+            {
+              "w": "Comenta.",
+              "inicio": 27.636,
+              "fim": 28.486
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Nosso primeiro Reels: 259 views. Depois, 8!\n\nOs seguintes ficaram entre 8 e 46. Sem anúncio, sem filtro. A gente explicava bem, mas ninguém parava o dedo.\n\nEntão mudamos tudo: gancho com atrito, vídeo mais curto, fim que pede conversa. E daqui para frente você vê cada número, bom ou ruim.\n\nQual foi o seu pior número? Comenta.",
+  "hashtags": [
+    "#bastidores",
+    "#reels",
+    "#marketingorganico",
+    "#instagramparanegocios",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/01-numeros-reais/narracao.mp3",
+    "duracao": 28.48
+  }
+}

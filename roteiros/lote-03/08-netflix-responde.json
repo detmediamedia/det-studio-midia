@@ -1,0 +1,473 @@
+{
+  "slug": "08-netflix-responde",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Resposta também é *conteúdo*",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "dark abstract lines motion",
+    "pixabay": {
+      "id": 27803,
+      "autor": "FreeCreativeStuff",
+      "url": "https://pixabay.com/videos/id-27803/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/08-netflix-responde/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "A Netflix",
+      "cenas": [
+        {
+          "fala": "[excited] A Netflix responde comentário. Você não.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "A Netflix *responde* comentário. Você não."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "A",
+              "inicio": 0.072,
+              "fim": 0.08
+            },
+            {
+              "w": "Netflix",
+              "inicio": 0.16,
+              "fim": 0.72
+            },
+            {
+              "w": "responde",
+              "inicio": 0.8,
+              "fim": 1.36
+            },
+            {
+              "w": "comentário.",
+              "inicio": 1.406,
+              "fim": 1.921
+            },
+            {
+              "w": "Você",
+              "inicio": 2.032,
+              "fim": 2.48
+            },
+            {
+              "w": "não.",
+              "inicio": 2.54,
+              "fim": 3.04
+            }
+          ]
+        },
+        {
+          "fala": "[confident] A Netflix Brasil responde fã com piada. E a resposta vira assunto.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "television screen living room night",
+              "pixabay": {
+                "id": 233390,
+                "autor": "Yasir1120",
+                "url": "https://pixabay.com/videos/id-233390/",
+                "vertical": true
+              },
+              "arquivo": "assets/clips/08-netflix-responde/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "Netflix Brasil",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "A",
+              "inicio": 3.43,
+              "fim": 3.44
+            },
+            {
+              "w": "Netflix",
+              "inicio": 3.52,
+              "fim": 4.08
+            },
+            {
+              "w": "Brasil",
+              "inicio": 4.149,
+              "fim": 4.56
+            },
+            {
+              "w": "responde",
+              "inicio": 4.62,
+              "fim": 5.12
+            },
+            {
+              "w": "fã",
+              "inicio": 5.24,
+              "fim": 5.44
+            },
+            {
+              "w": "com",
+              "inicio": 5.48,
+              "fim": 5.6
+            },
+            {
+              "w": "piada.",
+              "inicio": 5.68,
+              "fim": 6.36
+            },
+            {
+              "w": "E",
+              "inicio": 6.5,
+              "fim": 6.64
+            },
+            {
+              "w": "a",
+              "inicio": 6.68,
+              "fim": 6.72
+            },
+            {
+              "w": "resposta",
+              "inicio": 6.8,
+              "fim": 7.44
+            },
+            {
+              "w": "vira",
+              "inicio": 7.56,
+              "fim": 7.84
+            },
+            {
+              "w": "assunto.",
+              "inicio": 7.88,
+              "fim": 8.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "A vitrine",
+      "cenas": [
+        {
+          "fala": "[confident] Comentário é a parte pública da conversa. Todo mundo lê.",
+          "bloco": {
+            "tipo": "icones",
+            "itens": [
+              {
+                "icone": "MessageCircle",
+                "rotulo": "comentário"
+              },
+              {
+                "icone": "Users",
+                "rotulo": "conversa"
+              },
+              {
+                "icone": "Eye",
+                "rotulo": "todo mundo lê"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Comentário",
+              "inicio": 9.105,
+              "fim": 9.52
+            },
+            {
+              "w": "é",
+              "inicio": 9.6,
+              "fim": 9.68
+            },
+            {
+              "w": "a",
+              "inicio": 9.72,
+              "fim": 9.76
+            },
+            {
+              "w": "parte",
+              "inicio": 9.827,
+              "fim": 10.16
+            },
+            {
+              "w": "pública",
+              "inicio": 10.22,
+              "fim": 10.64
+            },
+            {
+              "w": "da",
+              "inicio": 10.667,
+              "fim": 10.72
+            },
+            {
+              "w": "conversa.",
+              "inicio": 10.77,
+              "fim": 11.44
+            },
+            {
+              "w": "Todo",
+              "inicio": 11.504,
+              "fim": 11.76
+            },
+            {
+              "w": "mundo",
+              "inicio": 11.8,
+              "fim": 12
+            },
+            {
+              "w": "lê.",
+              "inicio": 12.04,
+              "fim": 12.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O pior",
+      "cenas": [
+        {
+          "fala": "[confident] E o pior nem é esse.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "E o pior nem é *esse*."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "E",
+              "inicio": 12.71,
+              "fim": 12.72
+            },
+            {
+              "w": "o",
+              "inicio": 12.76,
+              "fim": 12.8
+            },
+            {
+              "w": "pior",
+              "inicio": 12.84,
+              "fim": 13.2
+            },
+            {
+              "w": "nem",
+              "inicio": 13.28,
+              "fim": 13.52
+            },
+            {
+              "w": "é",
+              "inicio": 13.6,
+              "fim": 13.68
+            },
+            {
+              "w": "esse.",
+              "inicio": 13.744,
+              "fim": 14.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O silêncio",
+      "cenas": [
+        {
+          "fala": "[confident] Comentário sem resposta diz: aqui ninguém escuta.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Visto e ignorado.",
+            "troca": "Respondido com jeito."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Comentário",
+              "inicio": 14.625,
+              "fim": 15.12
+            },
+            {
+              "w": "sem",
+              "inicio": 15.16,
+              "fim": 15.28
+            },
+            {
+              "w": "resposta",
+              "inicio": 15.351,
+              "fim": 15.92
+            },
+            {
+              "w": "diz:",
+              "inicio": 16.02,
+              "fim": 16.56
+            },
+            {
+              "w": "aqui",
+              "inicio": 16.608,
+              "fim": 16.8
+            },
+            {
+              "w": "ninguém",
+              "inicio": 16.88,
+              "fim": 17.28
+            },
+            {
+              "w": "escuta.",
+              "inicio": 17.34,
+              "fim": 18.2
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Responda com o tom da marca. Na primeira hora.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "typing reply smartphone close up",
+              "pixabay": {
+                "id": 130652,
+                "autor": "SYG_Anime",
+                "url": "https://pixabay.com/videos/id-130652/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/08-netflix-responde/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "primeira hora",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Responda",
+              "inicio": 18.755,
+              "fim": 19.12
+            },
+            {
+              "w": "com",
+              "inicio": 19.16,
+              "fim": 19.28
+            },
+            {
+              "w": "o",
+              "inicio": 19.32,
+              "fim": 19.36
+            },
+            {
+              "w": "tom",
+              "inicio": 19.42,
+              "fim": 19.6
+            },
+            {
+              "w": "da",
+              "inicio": 19.627,
+              "fim": 19.68
+            },
+            {
+              "w": "marca.",
+              "inicio": 19.747,
+              "fim": 20.24
+            },
+            {
+              "w": "Na",
+              "inicio": 20.293,
+              "fim": 20.4
+            },
+            {
+              "w": "primeira",
+              "inicio": 20.444,
+              "fim": 20.8
+            },
+            {
+              "w": "hora.",
+              "inicio": 20.864,
+              "fim": 21.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Resposta também é conteúdo. Você responde todo comentário? Prova aqui.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Prova aqui",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "MessageCircle",
+                "rotulo": "responde"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Resposta",
+              "inicio": 21.89,
+              "fim": 22.24
+            },
+            {
+              "w": "também",
+              "inicio": 22.309,
+              "fim": 22.72
+            },
+            {
+              "w": "é",
+              "inicio": 22.76,
+              "fim": 22.8
+            },
+            {
+              "w": "conteúdo.",
+              "inicio": 22.853,
+              "fim": 23.76
+            },
+            {
+              "w": "Você",
+              "inicio": 23.84,
+              "fim": 24.16
+            },
+            {
+              "w": "responde",
+              "inicio": 24.22,
+              "fim": 24.64
+            },
+            {
+              "w": "todo",
+              "inicio": 24.72,
+              "fim": 25.04
+            },
+            {
+              "w": "comentário?",
+              "inicio": 25.086,
+              "fim": 25.68
+            },
+            {
+              "w": "Prova",
+              "inicio": 25.82,
+              "fim": 26.32
+            },
+            {
+              "w": "aqui.",
+              "inicio": 26.384,
+              "fim": 26.72
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "A Netflix responde comentário. Você não.\n\nA Netflix Brasil responde fã com piada e a resposta vira assunto. Comentário é a parte pública da conversa: todo mundo lê. Sem resposta, ele diz que ali ninguém escuta.\n\nResponda com o tom da marca, na primeira hora.\n\nVocê responde todo comentário? Prova aqui.",
+  "hashtags": [
+    "#comunidade",
+    "#engajamento",
+    "#branding",
+    "#marketingorganico",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/08-netflix-responde/narracao.mp3",
+    "duracao": 26.72
+  }
+}

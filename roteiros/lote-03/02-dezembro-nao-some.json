@@ -1,0 +1,465 @@
+{
+  "slug": "02-dezembro-nao-some",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Dezembro decide o seu *janeiro*",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "christmas lights bokeh dark",
+    "pixabay": {
+      "id": 8643,
+      "autor": "Sephelonor",
+      "url": "https://pixabay.com/videos/id-8643/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/02-dezembro-nao-some/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "O erro",
+      "cenas": [
+        {
+          "fala": "[excited] Dezembro NÃO é mês de sumir!",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Dezembro *NÃO* é mês de sumir!"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Dezembro",
+              "inicio": 0.275,
+              "fim": 0.72
+            },
+            {
+              "w": "NÃO",
+              "inicio": 0.92,
+              "fim": 1.36
+            },
+            {
+              "w": "é",
+              "inicio": 1.4,
+              "fim": 1.44
+            },
+            {
+              "w": "mês",
+              "inicio": 1.56,
+              "fim": 1.84
+            },
+            {
+              "w": "de",
+              "inicio": 1.867,
+              "fim": 1.92
+            },
+            {
+              "w": "sumir!",
+              "inicio": 1.98,
+              "fim": 2.48
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Seu cliente está no celular. Comprando, pesquisando, decidindo.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "online shopping smartphone hands",
+              "pixabay": {
+                "id": 130213,
+                "autor": "Amorn_mimi",
+                "url": "https://pixabay.com/videos/id-130213/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/02-dezembro-nao-some/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "dezembro",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Seu",
+              "inicio": 3.267,
+              "fim": 3.36
+            },
+            {
+              "w": "cliente",
+              "inicio": 3.41,
+              "fim": 3.76
+            },
+            {
+              "w": "está",
+              "inicio": 3.808,
+              "fim": 4
+            },
+            {
+              "w": "no",
+              "inicio": 4.053,
+              "fim": 4.16
+            },
+            {
+              "w": "celular.",
+              "inicio": 4.21,
+              "fim": 4.88
+            },
+            {
+              "w": "Comprando,",
+              "inicio": 4.92,
+              "fim": 5.52
+            },
+            {
+              "w": "pesquisando,",
+              "inicio": 5.58,
+              "fim": 6.48
+            },
+            {
+              "w": "decidindo.",
+              "inicio": 6.533,
+              "fim": 7.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O espaço",
+      "cenas": [
+        {
+          "fala": "[confident] Muita marca para de postar. Sobra espaço para quem fica.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Pausa até janeiro.",
+            "troca": "Espaço para quem fica."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Muita",
+              "inicio": 7.848,
+              "fim": 8
+            },
+            {
+              "w": "marca",
+              "inicio": 8.067,
+              "fim": 8.4
+            },
+            {
+              "w": "para",
+              "inicio": 8.496,
+              "fim": 8.88
+            },
+            {
+              "w": "de",
+              "inicio": 8.907,
+              "fim": 8.96
+            },
+            {
+              "w": "postar.",
+              "inicio": 9.024,
+              "fim": 9.52
+            },
+            {
+              "w": "Sobra",
+              "inicio": 9.72,
+              "fim": 10.16
+            },
+            {
+              "w": "espaço",
+              "inicio": 10.229,
+              "fim": 10.64
+            },
+            {
+              "w": "para",
+              "inicio": 10.688,
+              "fim": 10.88
+            },
+            {
+              "w": "quem",
+              "inicio": 10.912,
+              "fim": 11.04
+            },
+            {
+              "w": "fica.",
+              "inicio": 11.12,
+              "fim": 11.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O detalhe",
+      "cenas": [
+        {
+          "fala": "[confident] E o detalhe custa caro.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "E o detalhe custa *caro*.",
+            "sub": "janeiro"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "E",
+              "inicio": 12.088,
+              "fim": 12.115
+            },
+            {
+              "w": "o",
+              "inicio": 12.141,
+              "fim": 12.168
+            },
+            {
+              "w": "detalhe",
+              "inicio": 12.235,
+              "fim": 12.648
+            },
+            {
+              "w": "custa",
+              "inicio": 12.744,
+              "fim": 13.208
+            },
+            {
+              "w": "caro.",
+              "inicio": 13.308,
+              "fim": 13.768
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O plano",
+      "cenas": [
+        {
+          "fala": "[confident] Janeiro se planeja agora. Pautas, datas e roteiros prontos.",
+          "bloco": {
+            "tipo": "terminal",
+            "titulo": "~/det-media/janeiro",
+            "linhas": [
+              {
+                "prefixo": ">",
+                "texto": "pautas: definidas"
+              },
+              {
+                "prefixo": "→",
+                "texto": "datas: no calendário"
+              },
+              {
+                "prefixo": "✓",
+                "texto": "roteiros: prontos"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Janeiro",
+              "inicio": 14.99,
+              "fim": 15.13
+            },
+            {
+              "w": "se",
+              "inicio": 15.21,
+              "fim": 15.37
+            },
+            {
+              "w": "planeja",
+              "inicio": 15.423,
+              "fim": 15.85
+            },
+            {
+              "w": "agora.",
+              "inicio": 15.93,
+              "fim": 16.57
+            },
+            {
+              "w": "Pautas,",
+              "inicio": 16.69,
+              "fim": 17.37
+            },
+            {
+              "w": "datas",
+              "inicio": 17.45,
+              "fim": 17.85
+            },
+            {
+              "w": "e",
+              "inicio": 17.97,
+              "fim": 18.09
+            },
+            {
+              "w": "roteiros",
+              "inicio": 18.143,
+              "fim": 18.57
+            },
+            {
+              "w": "prontos.",
+              "inicio": 18.623,
+              "fim": 19.37
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Quem chega planejado em janeiro não começa do zero.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "planning calendar notebook desk",
+              "pixabay": {
+                "id": 1028,
+                "autor": "Coverr-Free-Footage",
+                "url": "https://pixabay.com/videos/id-1028/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/02-dezembro-nao-some/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "planejado",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Quem",
+              "inicio": 19.59,
+              "fim": 19.697
+            },
+            {
+              "w": "chega",
+              "inicio": 19.757,
+              "fim": 20.017
+            },
+            {
+              "w": "planejado",
+              "inicio": 20.07,
+              "fim": 20.657
+            },
+            {
+              "w": "em",
+              "inicio": 20.684,
+              "fim": 20.737
+            },
+            {
+              "w": "janeiro",
+              "inicio": 20.801,
+              "fim": 21.217
+            },
+            {
+              "w": "não",
+              "inicio": 21.317,
+              "fim": 21.617
+            },
+            {
+              "w": "começa",
+              "inicio": 21.697,
+              "fim": 22.177
+            },
+            {
+              "w": "do",
+              "inicio": 22.23,
+              "fim": 22.337
+            },
+            {
+              "w": "zero.",
+              "inicio": 22.417,
+              "fim": 23.017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Dezembro decide o seu janeiro. Já planejou? Comenta sim ou não.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Comenta sim ou não",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "Calendar",
+                "rotulo": "janeiro"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Dezembro",
+              "inicio": 23.557,
+              "fim": 23.937
+            },
+            {
+              "w": "decide",
+              "inicio": 24.04,
+              "fim": 24.657
+            },
+            {
+              "w": "o",
+              "inicio": 24.737,
+              "fim": 24.817
+            },
+            {
+              "w": "seu",
+              "inicio": 24.857,
+              "fim": 24.977
+            },
+            {
+              "w": "janeiro.",
+              "inicio": 25.041,
+              "fim": 25.737
+            },
+            {
+              "w": "Já",
+              "inicio": 25.83,
+              "fim": 26.017
+            },
+            {
+              "w": "planejou?",
+              "inicio": 26.07,
+              "fim": 26.657
+            },
+            {
+              "w": "Comenta",
+              "inicio": 26.757,
+              "fim": 27.297
+            },
+            {
+              "w": "sim",
+              "inicio": 27.437,
+              "fim": 27.857
+            },
+            {
+              "w": "ou",
+              "inicio": 27.964,
+              "fim": 28.177
+            },
+            {
+              "w": "não.",
+              "inicio": 28.237,
+              "fim": 28.737
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Dezembro NÃO é mês de sumir!\n\nSeu cliente está no celular: comprando, pesquisando, decidindo. Muita marca para de postar e sobra espaço para quem fica.\n\nE janeiro se planeja agora. Pautas, datas e roteiros prontos antes da virada.\n\nJá planejou janeiro? Comenta sim ou não.",
+  "hashtags": [
+    "#dezembro",
+    "#planejamento",
+    "#calendariodeconteudo",
+    "#marketingorganico",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/02-dezembro-nao-some/narracao.mp3",
+    "duracao": 28.72
+  }
+}

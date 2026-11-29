@@ -1,0 +1,450 @@
+{
+  "slug": "10-tres-erros-ao-publicar",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Antes de *publicar*, confira três coisas",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "dark abstract lines motion",
+    "pixabay": {
+      "id": 27794,
+      "autor": "FreeCreativeStuff",
+      "url": "https://pixabay.com/videos/id-27794/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/10-tres-erros-ao-publicar/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "Erro 1",
+      "cenas": [
+        {
+          "fala": "[excited] Você aperta publicar e erra 3 coisas.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Você aperta publicar e erra *3* coisas."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Você",
+              "inicio": 0.202,
+              "fim": 0.24
+            },
+            {
+              "w": "aperta",
+              "inicio": 0.293,
+              "fim": 0.64
+            },
+            {
+              "w": "publicar",
+              "inicio": 0.709,
+              "fim": 1.36
+            },
+            {
+              "w": "e",
+              "inicio": 1.44,
+              "fim": 1.52
+            },
+            {
+              "w": "erra",
+              "inicio": 1.58,
+              "fim": 1.84
+            },
+            {
+              "w": "3",
+              "inicio": 2.08,
+              "fim": 2.32
+            },
+            {
+              "w": "coisas.",
+              "inicio": 2.373,
+              "fim": 3.2
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Um: a capa não diz o assunto.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "scrolling instagram grid phone",
+              "pixabay": {
+                "id": 134872,
+                "autor": "anijom",
+                "url": "https://pixabay.com/videos/id-134872/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/10-tres-erros-ao-publicar/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "erro 1",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Um:",
+              "inicio": 3.587,
+              "fim": 4.16
+            },
+            {
+              "w": "a",
+              "inicio": 4.2,
+              "fim": 4.24
+            },
+            {
+              "w": "capa",
+              "inicio": 4.34,
+              "fim": 4.72
+            },
+            {
+              "w": "não",
+              "inicio": 4.8,
+              "fim": 5.04
+            },
+            {
+              "w": "diz",
+              "inicio": 5.1,
+              "fim": 5.28
+            },
+            {
+              "w": "o",
+              "inicio": 5.32,
+              "fim": 5.36
+            },
+            {
+              "w": "assunto.",
+              "inicio": 5.4,
+              "fim": 6.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Erro 2",
+      "cenas": [
+        {
+          "fala": "[confident] Dois: a primeira linha da legenda não puxa ninguém.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Olha esse post novo.",
+            "troca": "Uma frase que puxa."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Dois:",
+              "inicio": 6.621,
+              "fim": 7.288
+            },
+            {
+              "w": "a",
+              "inicio": 7.328,
+              "fim": 7.368
+            },
+            {
+              "w": "primeira",
+              "inicio": 7.421,
+              "fim": 7.848
+            },
+            {
+              "w": "linha",
+              "inicio": 7.888,
+              "fim": 8.088
+            },
+            {
+              "w": "da",
+              "inicio": 8.141,
+              "fim": 8.248
+            },
+            {
+              "w": "legenda",
+              "inicio": 8.308,
+              "fim": 8.728
+            },
+            {
+              "w": "não",
+              "inicio": 8.788,
+              "fim": 8.968
+            },
+            {
+              "w": "puxa",
+              "inicio": 9.048,
+              "fim": 9.328
+            },
+            {
+              "w": "ninguém.",
+              "inicio": 9.348,
+              "fim": 10.128
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Erro 3",
+      "cenas": [
+        {
+          "fala": "[confident] O terceiro quase todo mundo erra.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "O terceiro quase todo mundo *erra*.",
+            "sub": "erro 3"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "O",
+              "inicio": 10.638,
+              "fim": 10.648
+            },
+            {
+              "w": "terceiro",
+              "inicio": 10.728,
+              "fim": 11.208
+            },
+            {
+              "w": "quase",
+              "inicio": 11.315,
+              "fim": 11.768
+            },
+            {
+              "w": "todo",
+              "inicio": 11.848,
+              "fim": 12.168
+            },
+            {
+              "w": "mundo",
+              "inicio": 12.221,
+              "fim": 12.488
+            },
+            {
+              "w": "erra.",
+              "inicio": 12.548,
+              "fim": 13.248
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Três: você publica e fecha o aplicativo.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "hand holding smartphone home screen",
+              "pixabay": {
+                "id": 197,
+                "autor": "Life-Of-Vids",
+                "url": "https://pixabay.com/videos/id-197/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/10-tres-erros-ao-publicar/cena-05.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "primeira hora",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Três:",
+              "inicio": 13.669,
+              "fim": 14.496
+            },
+            {
+              "w": "você",
+              "inicio": 14.544,
+              "fim": 14.736
+            },
+            {
+              "w": "publica",
+              "inicio": 14.805,
+              "fim": 15.296
+            },
+            {
+              "w": "e",
+              "inicio": 15.416,
+              "fim": 15.536
+            },
+            {
+              "w": "fecha",
+              "inicio": 15.616,
+              "fim": 16.016
+            },
+            {
+              "w": "o",
+              "inicio": 16.056,
+              "fim": 16.096
+            },
+            {
+              "w": "aplicativo.",
+              "inicio": 16.149,
+              "fim": 16.896
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "A conferência",
+      "cenas": [
+        {
+          "fala": "[confident] Capa clara. Primeira linha forte. Uma hora respondendo.",
+          "bloco": {
+            "tipo": "terminal",
+            "titulo": "~/det-media/checklist",
+            "linhas": [
+              {
+                "prefixo": ">",
+                "texto": "capa: clara"
+              },
+              {
+                "prefixo": "→",
+                "texto": "primeira linha: forte"
+              },
+              {
+                "prefixo": "✓",
+                "texto": "uma hora respondendo"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Capa",
+              "inicio": 17.906,
+              "fim": 18.016
+            },
+            {
+              "w": "clara.",
+              "inicio": 18.069,
+              "fim": 18.416
+            },
+            {
+              "w": "Primeira",
+              "inicio": 18.523,
+              "fim": 19.216
+            },
+            {
+              "w": "linha",
+              "inicio": 19.269,
+              "fim": 19.536
+            },
+            {
+              "w": "forte.",
+              "inicio": 19.616,
+              "fim": 20.096
+            },
+            {
+              "w": "Uma",
+              "inicio": 20.296,
+              "fim": 20.896
+            },
+            {
+              "w": "hora",
+              "inicio": 20.976,
+              "fim": 21.296
+            },
+            {
+              "w": "respondendo.",
+              "inicio": 21.346,
+              "fim": 22.416
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Agora você confere as três antes. Qual você pula sempre? Comenta.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Comenta o número",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "Check",
+                "rotulo": "confere antes"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Agora",
+              "inicio": 22.949,
+              "fim": 23.136
+            },
+            {
+              "w": "você",
+              "inicio": 23.2,
+              "fim": 23.456
+            },
+            {
+              "w": "confere",
+              "inicio": 23.504,
+              "fim": 23.856
+            },
+            {
+              "w": "as",
+              "inicio": 23.909,
+              "fim": 24.016
+            },
+            {
+              "w": "três",
+              "inicio": 24.096,
+              "fim": 24.416
+            },
+            {
+              "w": "antes.",
+              "inicio": 24.496,
+              "fim": 25.136
+            },
+            {
+              "w": "Qual",
+              "inicio": 25.216,
+              "fim": 25.536
+            },
+            {
+              "w": "você",
+              "inicio": 25.6,
+              "fim": 25.856
+            },
+            {
+              "w": "pula",
+              "inicio": 25.896,
+              "fim": 26.176
+            },
+            {
+              "w": "sempre?",
+              "inicio": 26.245,
+              "fim": 26.936
+            },
+            {
+              "w": "Comenta.",
+              "inicio": 27.006,
+              "fim": 27.616
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Você aperta publicar e erra 3 coisas.\n\n1. A capa não diz o assunto.\n2. A primeira linha da legenda não puxa ninguém.\n3. Você publica e fecha o aplicativo.\n\nCapa clara, primeira linha forte, uma hora respondendo. Qual você pula sempre? Comenta.",
+  "hashtags": [
+    "#reels",
+    "#checklist",
+    "#dicasdeinstagram",
+    "#marketingorganico",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/10-tres-erros-ao-publicar/narracao.mp3",
+    "duracao": 27.6
+  }
+}

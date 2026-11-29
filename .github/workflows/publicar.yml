@@ -9,6 +9,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  issues: write
 jobs:
   fila:
     runs-on: ubuntu-latest
@@ -28,6 +29,28 @@ jobs:
           NUVEM: '1'
           TZ: America/Sao_Paulo
         run: node scripts/publicar.mjs --fila
+      - name: Vigia da fila (avisa por e-mail quando restam 2 dias ou menos)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TZ: America/Sao_Paulo
+        run: |
+          DIAS=$(node -e '
+            const f = require("./data/fila-publicacao.json"); const agora = Date.now();
+            const fut = f.filter(i => i.status === "agendado" && new Date(i.quando) > agora).sort((a, b) => a.quando.localeCompare(b.quando));
+            const dias = fut.length ? Math.ceil((new Date(fut[fut.length - 1].quando) - agora) / 864e5) : 0;
+            console.error(`fila: ${fut.length} agendado(s), cobre ${dias} dia(s)`); console.log(dias);')
+          ABERTO=$(gh issue list --state open --search "in:title Fila de Reels" --json number --jq '.[0].number')
+          if [ "$DIAS" -le 2 ]; then
+            if [ -z "$ABERTO" ]; then
+              gh issue create --title "Fila de Reels acaba em $DIAS dia(s): gerar vídeos novos" \
+                --body "A fila do @dett.midia cobre só $DIAS dia(s). No Mac: abra o Terminal, cd ~/det-studio && claude, e peça um lote novo (ex.: /lote 7). O lote só está pronto quando a tabela do enviar-fila aparecer. Este aviso fecha sozinho quando a fila voltar a ter mais de 2 dias."
+            fi
+          elif [ -n "$ABERTO" ]; then
+            gh issue close "$ABERTO" --comment "Fila reabastecida: cobre $DIAS dia(s)."
+          fi
       - name: Salvar estado da fila
         run: |
           git config user.name "det-studio bot"

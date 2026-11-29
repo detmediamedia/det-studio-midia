@@ -1,0 +1,478 @@
+{
+  "slug": "04-coruja-personalidade",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Sua marca tem *voz* de quê?",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "abstract gold particles black background",
+    "pixabay": {
+      "id": 22908,
+      "autor": "FreeCreativeStuff",
+      "url": "https://pixabay.com/videos/id-22908/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/04-coruja-personalidade/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "A coruja",
+      "cenas": [
+        {
+          "fala": "[excited] Uma coruja tem mais personalidade que a sua marca.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Uma coruja tem mais *personalidade* que a sua marca."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Uma",
+              "inicio": 0.136,
+              "fim": 0.16
+            },
+            {
+              "w": "coruja",
+              "inicio": 0.22,
+              "fim": 0.64
+            },
+            {
+              "w": "tem",
+              "inicio": 0.7,
+              "fim": 0.88
+            },
+            {
+              "w": "mais",
+              "inicio": 0.912,
+              "fim": 1.04
+            },
+            {
+              "w": "personalidade",
+              "inicio": 1.102,
+              "fim": 1.92
+            },
+            {
+              "w": "que",
+              "inicio": 1.96,
+              "fim": 2.08
+            },
+            {
+              "w": "a",
+              "inicio": 2.14,
+              "fim": 2.2
+            },
+            {
+              "w": "sua",
+              "inicio": 2.23,
+              "fim": 2.32
+            },
+            {
+              "w": "marca.",
+              "inicio": 2.387,
+              "fim": 3.12
+            }
+          ]
+        },
+        {
+          "fala": "[confident] A coruja da Duolingo tem jeito de falar. Todo mundo reconhece.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "owl close up",
+              "pixabay": {
+                "id": 18244,
+                "autor": "Lirofilm",
+                "url": "https://pixabay.com/videos/id-18244/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/04-coruja-personalidade/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "Duolingo",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "A",
+              "inicio": 3.36,
+              "fim": 3.387
+            },
+            {
+              "w": "coruja",
+              "inicio": 3.4,
+              "fim": 3.68
+            },
+            {
+              "w": "da",
+              "inicio": 3.707,
+              "fim": 3.76
+            },
+            {
+              "w": "Duolingo",
+              "inicio": 3.813,
+              "fim": 4.4
+            },
+            {
+              "w": "tem",
+              "inicio": 4.46,
+              "fim": 4.64
+            },
+            {
+              "w": "jeito",
+              "inicio": 4.693,
+              "fim": 4.96
+            },
+            {
+              "w": "de",
+              "inicio": 4.987,
+              "fim": 5.04
+            },
+            {
+              "w": "falar.",
+              "inicio": 5.08,
+              "fim": 5.68
+            },
+            {
+              "w": "Todo",
+              "inicio": 5.728,
+              "fim": 5.92
+            },
+            {
+              "w": "mundo",
+              "inicio": 5.96,
+              "fim": 6.16
+            },
+            {
+              "w": "reconhece.",
+              "inicio": 6.213,
+              "fim": 6.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O jeito",
+      "cenas": [
+        {
+          "fala": "[confident] Ela brinca, cobra e provoca. Sempre do mesmo jeito.",
+          "bloco": {
+            "tipo": "icones",
+            "itens": [
+              {
+                "icone": "Heart",
+                "rotulo": "brinca"
+              },
+              {
+                "icone": "Timer",
+                "rotulo": "cobra"
+              },
+              {
+                "icone": "Zap",
+                "rotulo": "provoca"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Ela",
+              "inicio": 7.187,
+              "fim": 7.28
+            },
+            {
+              "w": "brinca,",
+              "inicio": 7.36,
+              "fim": 7.92
+            },
+            {
+              "w": "cobra",
+              "inicio": 7.96,
+              "fim": 8.32
+            },
+            {
+              "w": "e",
+              "inicio": 8.4,
+              "fim": 8.48
+            },
+            {
+              "w": "provoca.",
+              "inicio": 8.544,
+              "fim": 9.44
+            },
+            {
+              "w": "Sempre",
+              "inicio": 9.52,
+              "fim": 9.84
+            },
+            {
+              "w": "do",
+              "inicio": 9.893,
+              "fim": 10
+            },
+            {
+              "w": "mesmo",
+              "inicio": 10.067,
+              "fim": 10.4
+            },
+            {
+              "w": "jeito.",
+              "inicio": 10.453,
+              "fim": 11.04
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O espelho",
+      "cenas": [
+        {
+          "fala": "[confident] Agora olha a sua marca.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Agora olha a *sua* marca."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Agora",
+              "inicio": 11.413,
+              "fim": 11.52
+            },
+            {
+              "w": "olha",
+              "inicio": 11.6,
+              "fim": 11.839
+            },
+            {
+              "w": "a",
+              "inicio": 11.84,
+              "fim": 11.841
+            },
+            {
+              "w": "sua",
+              "inicio": 11.9,
+              "fim": 12.08
+            },
+            {
+              "w": "marca.",
+              "inicio": 12.147,
+              "fim": 12.68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O problema",
+      "cenas": [
+        {
+          "fala": "[confident] Post educado, legenda neutra. Podia ser de qualquer empresa.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Post educado. Legenda neutra.",
+            "troca": "Podia ser de qualquer um."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Post",
+              "inicio": 13.072,
+              "fim": 13.12
+            },
+            {
+              "w": "educado,",
+              "inicio": 13.184,
+              "fim": 13.84
+            },
+            {
+              "w": "legenda",
+              "inicio": 13.94,
+              "fim": 14.56
+            },
+            {
+              "w": "neutra.",
+              "inicio": 14.624,
+              "fim": 15.28
+            },
+            {
+              "w": "Podia",
+              "inicio": 15.34,
+              "fim": 15.6
+            },
+            {
+              "w": "ser",
+              "inicio": 15.66,
+              "fim": 15.84
+            },
+            {
+              "w": "de",
+              "inicio": 15.893,
+              "fim": 16
+            },
+            {
+              "w": "qualquer",
+              "inicio": 16.036,
+              "fim": 16.32
+            },
+            {
+              "w": "empresa.",
+              "inicio": 16.38,
+              "fim": 17.04
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Escolha três palavras. É assim que sua marca fala.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "writing notebook pen close up",
+              "pixabay": {
+                "id": 12040,
+                "autor": "chayka1270",
+                "url": "https://pixabay.com/videos/id-12040/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/04-coruja-personalidade/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "três palavras",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Escolha",
+              "inicio": 17.413,
+              "fim": 17.68
+            },
+            {
+              "w": "três",
+              "inicio": 17.76,
+              "fim": 18.08
+            },
+            {
+              "w": "palavras.",
+              "inicio": 18.14,
+              "fim": 18.88
+            },
+            {
+              "w": "É",
+              "inicio": 18.96,
+              "fim": 19.04
+            },
+            {
+              "w": "assim",
+              "inicio": 19.093,
+              "fim": 19.36
+            },
+            {
+              "w": "que",
+              "inicio": 19.4,
+              "fim": 19.52
+            },
+            {
+              "w": "sua",
+              "inicio": 19.58,
+              "fim": 19.76
+            },
+            {
+              "w": "marca",
+              "inicio": 19.827,
+              "fim": 20.16
+            },
+            {
+              "w": "fala.",
+              "inicio": 20.2,
+              "fim": 20.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Se sua marca fosse um bicho, qual seria? Comenta.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Comenta o bicho",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "Type",
+                "rotulo": "três palavras"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Se",
+              "inicio": 21.107,
+              "fim": 21.12
+            },
+            {
+              "w": "sua",
+              "inicio": 21.18,
+              "fim": 21.36
+            },
+            {
+              "w": "marca",
+              "inicio": 21.427,
+              "fim": 21.76
+            },
+            {
+              "w": "fosse",
+              "inicio": 21.8,
+              "fim": 22
+            },
+            {
+              "w": "um",
+              "inicio": 22.027,
+              "fim": 22.08
+            },
+            {
+              "w": "bicho,",
+              "inicio": 22.12,
+              "fim": 22.56
+            },
+            {
+              "w": "qual",
+              "inicio": 22.592,
+              "fim": 22.72
+            },
+            {
+              "w": "seria?",
+              "inicio": 22.787,
+              "fim": 23.2
+            },
+            {
+              "w": "Comenta.",
+              "inicio": 23.32,
+              "fim": 24.16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Uma coruja tem mais personalidade que a sua marca.\n\nA coruja da Duolingo brinca, cobra e provoca, sempre do mesmo jeito. Todo mundo reconhece.\n\nAgora olha a sua: post educado, legenda neutra, podia ser de qualquer empresa. Escolha três palavras e fale sempre a partir delas.\n\nSe sua marca fosse um bicho, qual seria?",
+  "hashtags": [
+    "#branding",
+    "#tomdevoz",
+    "#marketingorganico",
+    "#instagramparanegocios",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/04-coruja-personalidade/narracao.mp3",
+    "duracao": 24.16
+  }
+}

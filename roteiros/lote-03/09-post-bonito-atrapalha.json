@@ -1,0 +1,476 @@
+{
+  "slug": "09-post-bonito-atrapalha",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Bonito não para o *dedo*",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "abstract gold particles black background",
+    "pixabay": {
+      "id": 233867,
+      "autor": "Mario_Krimer",
+      "url": "https://pixabay.com/videos/id-233867/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/09-post-bonito-atrapalha/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "O bonito",
+      "cenas": [
+        {
+          "fala": "[excited] Seu post bonito está te atrapalhando.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Seu post *bonito* está te atrapalhando."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Seu",
+              "inicio": 0.069,
+              "fim": 0.16
+            },
+            {
+              "w": "post",
+              "inicio": 0.224,
+              "fim": 0.48
+            },
+            {
+              "w": "bonito",
+              "inicio": 0.54,
+              "fim": 0.96
+            },
+            {
+              "w": "está",
+              "inicio": 1.008,
+              "fim": 1.2
+            },
+            {
+              "w": "te",
+              "inicio": 1.253,
+              "fim": 1.36
+            },
+            {
+              "w": "atrapalhando.",
+              "inicio": 1.4,
+              "fim": 2.36
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Todo mundo tem foto bonita. O feed está cheio delas.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "scrolling social media feed phone",
+              "pixabay": {
+                "id": 174003,
+                "autor": "Amorn_mimi",
+                "url": "https://pixabay.com/videos/id-174003/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/09-post-bonito-atrapalha/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "mais um",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Todo",
+              "inicio": 2.832,
+              "fim": 2.88
+            },
+            {
+              "w": "mundo",
+              "inicio": 2.947,
+              "fim": 3.28
+            },
+            {
+              "w": "tem",
+              "inicio": 3.34,
+              "fim": 3.52
+            },
+            {
+              "w": "foto",
+              "inicio": 3.568,
+              "fim": 3.76
+            },
+            {
+              "w": "bonita.",
+              "inicio": 3.8,
+              "fim": 4.4
+            },
+            {
+              "w": "O",
+              "inicio": 4.48,
+              "fim": 4.56
+            },
+            {
+              "w": "feed",
+              "inicio": 4.624,
+              "fim": 4.88
+            },
+            {
+              "w": "está",
+              "inicio": 4.928,
+              "fim": 5.12
+            },
+            {
+              "w": "cheio",
+              "inicio": 5.18,
+              "fim": 5.44
+            },
+            {
+              "w": "delas.",
+              "inicio": 5.5,
+              "fim": 5.921
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O problema",
+      "cenas": [
+        {
+          "fala": "[confident] Bonito agrada. Mas não faz ninguém parar.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Só bonito.",
+            "troca": "Bonito e com atrito."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Bonito",
+              "inicio": 6.69,
+              "fim": 6.88
+            },
+            {
+              "w": "agrada.",
+              "inicio": 6.94,
+              "fim": 7.6
+            },
+            {
+              "w": "Mas",
+              "inicio": 7.66,
+              "fim": 7.84
+            },
+            {
+              "w": "não",
+              "inicio": 7.88,
+              "fim": 8
+            },
+            {
+              "w": "faz",
+              "inicio": 8.1,
+              "fim": 8.4
+            },
+            {
+              "w": "ninguém",
+              "inicio": 8.46,
+              "fim": 8.8
+            },
+            {
+              "w": "parar.",
+              "inicio": 8.84,
+              "fim": 9.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O detalhe",
+      "cenas": [
+        {
+          "fala": "[confident] O detalhe que muda tudo.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "O detalhe que muda *tudo*."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "O",
+              "inicio": 9.91,
+              "fim": 9.92
+            },
+            {
+              "w": "detalhe",
+              "inicio": 10,
+              "fim": 10.48
+            },
+            {
+              "w": "que",
+              "inicio": 10.52,
+              "fim": 10.64
+            },
+            {
+              "w": "muda",
+              "inicio": 10.72,
+              "fim": 11.04
+            },
+            {
+              "w": "tudo.",
+              "inicio": 11.12,
+              "fim": 11.72
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Uma frase que incomoda. Um número real. Uma cena fora do padrão.",
+          "bloco": {
+            "tipo": "cartoes",
+            "itens": [
+              {
+                "icone": "Zap",
+                "titulo": "Frase que incomoda",
+                "linha": "Contraria o óbvio."
+              },
+              {
+                "icone": "Target",
+                "titulo": "Número real",
+                "linha": "Nunca inventado."
+              },
+              {
+                "icone": "Clapperboard",
+                "titulo": "Cena fora do padrão",
+                "linha": "O que ninguém mostra."
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Uma",
+              "inicio": 12.13,
+              "fim": 12.16
+            },
+            {
+              "w": "frase",
+              "inicio": 12.227,
+              "fim": 12.56
+            },
+            {
+              "w": "que",
+              "inicio": 12.6,
+              "fim": 12.72
+            },
+            {
+              "w": "incomoda.",
+              "inicio": 12.773,
+              "fim": 13.56
+            },
+            {
+              "w": "Um",
+              "inicio": 13.6,
+              "fim": 13.68
+            },
+            {
+              "w": "número",
+              "inicio": 13.737,
+              "fim": 14.08
+            },
+            {
+              "w": "real.",
+              "inicio": 14.16,
+              "fim": 14.72
+            },
+            {
+              "w": "Uma",
+              "inicio": 14.78,
+              "fim": 14.96
+            },
+            {
+              "w": "cena",
+              "inicio": 15.04,
+              "fim": 15.36
+            },
+            {
+              "w": "fora",
+              "inicio": 15.44,
+              "fim": 15.76
+            },
+            {
+              "w": "do",
+              "inicio": 15.813,
+              "fim": 15.92
+            },
+            {
+              "w": "padrão.",
+              "inicio": 15.968,
+              "fim": 16.68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O atrito",
+      "cenas": [
+        {
+          "fala": "[confident] A estética segura quem já parou. O atrito faz parar.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "hand stops scrolling smartphone",
+              "pixabay": {
+                "id": 34091,
+                "autor": "jLasWilson",
+                "url": "https://pixabay.com/videos/id-34091/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/09-post-bonito-atrapalha/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "atrito",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "A",
+              "inicio": 17.264,
+              "fim": 17.296
+            },
+            {
+              "w": "estética",
+              "inicio": 17.312,
+              "fim": 17.68
+            },
+            {
+              "w": "segura",
+              "inicio": 17.74,
+              "fim": 18.16
+            },
+            {
+              "w": "quem",
+              "inicio": 18.192,
+              "fim": 18.32
+            },
+            {
+              "w": "já",
+              "inicio": 18.427,
+              "fim": 18.64
+            },
+            {
+              "w": "parou.",
+              "inicio": 18.68,
+              "fim": 19.2
+            },
+            {
+              "w": "O",
+              "inicio": 19.28,
+              "fim": 19.36
+            },
+            {
+              "w": "atrito",
+              "inicio": 19.44,
+              "fim": 19.92
+            },
+            {
+              "w": "faz",
+              "inicio": 19.98,
+              "fim": 20.16
+            },
+            {
+              "w": "parar.",
+              "inicio": 20.22,
+              "fim": 20.96
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Bonito ou que para o dedo? Escolhe um e comenta.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Escolhe e comenta",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "Eye",
+                "rotulo": "para o dedo"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Bonito",
+              "inicio": 21.41,
+              "fim": 21.76
+            },
+            {
+              "w": "ou",
+              "inicio": 21.84,
+              "fim": 22
+            },
+            {
+              "w": "que",
+              "inicio": 22.04,
+              "fim": 22.16
+            },
+            {
+              "w": "para",
+              "inicio": 22.208,
+              "fim": 22.4
+            },
+            {
+              "w": "o",
+              "inicio": 22.44,
+              "fim": 22.48
+            },
+            {
+              "w": "dedo?",
+              "inicio": 22.54,
+              "fim": 23.08
+            },
+            {
+              "w": "Escolhe",
+              "inicio": 23.173,
+              "fim": 23.6
+            },
+            {
+              "w": "um",
+              "inicio": 23.68,
+              "fim": 23.84
+            },
+            {
+              "w": "e",
+              "inicio": 24,
+              "fim": 24.16
+            },
+            {
+              "w": "comenta.",
+              "inicio": 24.22,
+              "fim": 24.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Seu post bonito está te atrapalhando.\n\nTodo mundo tem foto bonita. Bonito agrada, mas não faz ninguém parar. O que faz parar é atrito: uma frase que incomoda, um número real, uma cena fora do padrão.\n\nA estética segura quem já parou.\n\nBonito ou que para o dedo? Escolhe um.",
+  "hashtags": [
+    "#conteudo",
+    "#estetica",
+    "#marketingorganico",
+    "#instagramparanegocios",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/09-post-bonito-atrapalha/narracao.mp3",
+    "duracao": 24.8
+  }
+}

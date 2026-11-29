@@ -1,0 +1,496 @@
+{
+  "slug": "07-reels-de-8-views",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "O que um Reels de *8 views* ensina",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "dark city lights bokeh night",
+    "pixabay": {
+      "id": 28862,
+      "autor": "FreeCreativeStuff",
+      "url": "https://pixabay.com/videos/id-28862/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/07-reels-de-8-views/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "O pior",
+      "cenas": [
+        {
+          "fala": "[excited] Nosso pior Reels fez 8 views. Aprendemos mais com ele.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Nosso pior Reels fez *8 views.* Aprendemos mais com ele."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Nosso",
+              "inicio": 0.204,
+              "fim": 0.32
+            },
+            {
+              "w": "pior",
+              "inicio": 0.4,
+              "fim": 0.8
+            },
+            {
+              "w": "Reels",
+              "inicio": 0.853,
+              "fim": 1.28
+            },
+            {
+              "w": "fez",
+              "inicio": 1.36,
+              "fim": 1.68
+            },
+            {
+              "w": "8",
+              "inicio": 1.92,
+              "fim": 2.24
+            },
+            {
+              "w": "views.",
+              "inicio": 2.333,
+              "fim": 3
+            },
+            {
+              "w": "Aprendemos",
+              "inicio": 3.1,
+              "fim": 3.76
+            },
+            {
+              "w": "mais",
+              "inicio": 3.808,
+              "fim": 4
+            },
+            {
+              "w": "com",
+              "inicio": 4.06,
+              "fim": 4.24
+            },
+            {
+              "w": "ele.",
+              "inicio": 4.3,
+              "fim": 4.8
+            }
+          ]
+        },
+        {
+          "fala": "[confident] O primeiro fez 259. Esse, 8. Mesma conta.",
+          "bloco": {
+            "tipo": "terminal",
+            "titulo": "~/det-media/reels",
+            "linhas": [
+              {
+                "prefixo": ">",
+                "texto": "primeiro: 259 views"
+              },
+              {
+                "prefixo": "→",
+                "texto": "pior: 8 views"
+              },
+              {
+                "prefixo": "✓",
+                "texto": "mesma conta"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "O",
+              "inicio": 5.187,
+              "fim": 5.207
+            },
+            {
+              "w": "primeiro",
+              "inicio": 5.251,
+              "fim": 5.607
+            },
+            {
+              "w": "fez",
+              "inicio": 5.687,
+              "fim": 5.927
+            },
+            {
+              "w": "259.",
+              "inicio": 6.647,
+              "fim": 7.607
+            },
+            {
+              "w": "Esse,",
+              "inicio": 7.687,
+              "fim": 8.007
+            },
+            {
+              "w": "8.",
+              "inicio": 8.327,
+              "fim": 8.647
+            },
+            {
+              "w": "Mesma",
+              "inicio": 8.807,
+              "fim": 9.367
+            },
+            {
+              "w": "conta.",
+              "inicio": 9.447,
+              "fim": 10.167
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Não apaga",
+      "cenas": [
+        {
+          "fala": "[confident] Vídeo fraco a gente não apaga. A gente abre.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "analyzing data laptop screen",
+              "pixabay": {
+                "id": 26537,
+                "autor": "ninosouza",
+                "url": "https://pixabay.com/videos/id-26537/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/07-reels-de-8-views/cena-03.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "não apaga",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Vídeo",
+              "inicio": 10.78,
+              "fim": 10.967
+            },
+            {
+              "w": "fraco",
+              "inicio": 11.02,
+              "fim": 11.367
+            },
+            {
+              "w": "a",
+              "inicio": 11.407,
+              "fim": 11.447
+            },
+            {
+              "w": "gente",
+              "inicio": 11.5,
+              "fim": 11.767
+            },
+            {
+              "w": "não",
+              "inicio": 11.827,
+              "fim": 12.007
+            },
+            {
+              "w": "apaga.",
+              "inicio": 12.06,
+              "fim": 12.647
+            },
+            {
+              "w": "A",
+              "inicio": 12.727,
+              "fim": 12.807
+            },
+            {
+              "w": "gente",
+              "inicio": 12.887,
+              "fim": 13.287
+            },
+            {
+              "w": "abre.",
+              "inicio": 13.399,
+              "fim": 13.927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O olhar",
+      "cenas": [
+        {
+          "fala": "[confident] Repara no que a gente olha.",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Repara no que a gente *olha*."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Repara",
+              "inicio": 14.724,
+              "fim": 15.054
+            },
+            {
+              "w": "no",
+              "inicio": 15.081,
+              "fim": 15.134
+            },
+            {
+              "w": "que",
+              "inicio": 15.154,
+              "fim": 15.214
+            },
+            {
+              "w": "a",
+              "inicio": 15.254,
+              "fim": 15.294
+            },
+            {
+              "w": "gente",
+              "inicio": 15.334,
+              "fim": 15.534
+            },
+            {
+              "w": "olha.",
+              "inicio": 15.614,
+              "fim": 15.934
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Os dois primeiros segundos. Onde a pessoa saiu. Se alguém comentou.",
+          "bloco": {
+            "tipo": "icones",
+            "itens": [
+              {
+                "icone": "Timer",
+                "rotulo": "dois segundos"
+              },
+              {
+                "icone": "LogOut",
+                "rotulo": "onde saiu"
+              },
+              {
+                "icone": "MessageCircle",
+                "rotulo": "comentou?"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Os",
+              "inicio": 16.368,
+              "fim": 16.421
+            },
+            {
+              "w": "dois",
+              "inicio": 16.501,
+              "fim": 16.821
+            },
+            {
+              "w": "primeiros",
+              "inicio": 16.888,
+              "fim": 17.381
+            },
+            {
+              "w": "segundos.",
+              "inicio": 17.452,
+              "fim": 18.261
+            },
+            {
+              "w": "Onde",
+              "inicio": 18.381,
+              "fim": 18.581
+            },
+            {
+              "w": "a",
+              "inicio": 18.681,
+              "fim": 18.781
+            },
+            {
+              "w": "pessoa",
+              "inicio": 18.81,
+              "fim": 18.981
+            },
+            {
+              "w": "saiu.",
+              "inicio": 19.061,
+              "fim": 19.461
+            },
+            {
+              "w": "Se",
+              "inicio": 19.594,
+              "fim": 19.861
+            },
+            {
+              "w": "alguém",
+              "inicio": 19.941,
+              "fim": 20.261
+            },
+            {
+              "w": "comentou.",
+              "inicio": 20.318,
+              "fim": 21.141
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "A regra",
+      "cenas": [
+        {
+          "fala": "[confident] Cada resposta vira regra no próximo vídeo.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "writing notes notebook close up",
+              "pixabay": {
+                "id": 41121,
+                "autor": "wonderlandwoo",
+                "url": "https://pixabay.com/videos/id-41121/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/07-reels-de-8-views/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "regra",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Cada",
+              "inicio": 21.471,
+              "fim": 21.711
+            },
+            {
+              "w": "resposta",
+              "inicio": 21.791,
+              "fim": 22.431
+            },
+            {
+              "w": "vira",
+              "inicio": 22.511,
+              "fim": 22.831
+            },
+            {
+              "w": "regra",
+              "inicio": 22.938,
+              "fim": 23.311
+            },
+            {
+              "w": "no",
+              "inicio": 23.391,
+              "fim": 23.551
+            },
+            {
+              "w": "próximo",
+              "inicio": 23.601,
+              "fim": 23.951
+            },
+            {
+              "w": "vídeo.",
+              "inicio": 24.018,
+              "fim": 24.671
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] O de 8 ensinou mais. Você estuda os fracos ou apaga?",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Estuda ou apaga?",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "RefreshCw",
+                "rotulo": "vira regra"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "O",
+              "inicio": 25.058,
+              "fim": 25.078
+            },
+            {
+              "w": "de",
+              "inicio": 25.131,
+              "fim": 25.238
+            },
+            {
+              "w": "8",
+              "inicio": 25.318,
+              "fim": 25.638
+            },
+            {
+              "w": "ensinou",
+              "inicio": 25.718,
+              "fim": 26.118
+            },
+            {
+              "w": "mais.",
+              "inicio": 26.214,
+              "fim": 26.998
+            },
+            {
+              "w": "Você",
+              "inicio": 27.078,
+              "fim": 27.398
+            },
+            {
+              "w": "estuda",
+              "inicio": 27.458,
+              "fim": 27.798
+            },
+            {
+              "w": "os",
+              "inicio": 27.851,
+              "fim": 27.958
+            },
+            {
+              "w": "fracos",
+              "inicio": 27.985,
+              "fim": 28.518
+            },
+            {
+              "w": "ou",
+              "inicio": 28.625,
+              "fim": 28.838
+            },
+            {
+              "w": "apaga?",
+              "inicio": 28.918,
+              "fim": 29.558
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Nosso pior Reels fez 8 views. Aprendemos mais com ele do que com o de 259.\n\nVídeo fraco a gente não apaga, a gente abre: os dois primeiros segundos, onde a pessoa saiu, se alguém comentou. Cada resposta vira regra no próximo vídeo.\n\nVocê estuda os fracos ou apaga? Comenta.",
+  "hashtags": [
+    "#bastidores",
+    "#reels",
+    "#metricas",
+    "#marketingorganico",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/07-reels-de-8-views/narracao.mp3",
+    "duracao": 29.52
+  }
+}

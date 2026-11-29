@@ -116,15 +116,73 @@
     "roteiro": "roteiros/lote-02/01-salvamento-e-intencao.json",
     "quando": "2026-11-22T14:45:00.000Z",
     "status": "postado",
-    "link": "https://www.instagram.com/reel/DgDHwfTDzWf/",
-    "publicado_em": "2026-11-22T15:25:25.064Z"
+    "link": "https://www.instagram.com/reel/DgDHwfTDzWf/"
   },
   {
     "slug": "02-quem-fala-com-todos",
     "roteiro": "roteiros/lote-02/02-quem-fala-com-todos.json",
     "quando": "2026-11-23T14:45:00.000Z",
     "status": "postado",
-    "link": "https://www.instagram.com/reel/DgFoN6FDuu2/",
-    "publicado_em": "2026-11-23T14:47:31.189Z"
+    "link": "https://www.instagram.com/reel/DgFoN6FDuu2/"
+  },
+  {
+    "slug": "01-numeros-reais",
+    "roteiro": "roteiros/lote-03/01-numeros-reais.json",
+    "quando": "2026-11-30T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "02-dezembro-nao-some",
+    "roteiro": "roteiros/lote-03/02-dezembro-nao-some.json",
+    "quando": "2026-12-01T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "03-pare-de-pedir-seguir",
+    "roteiro": "roteiros/lote-03/03-pare-de-pedir-seguir.json",
+    "quando": "2026-12-02T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "04-coruja-personalidade",
+    "roteiro": "roteiros/lote-03/04-coruja-personalidade.json",
+    "quando": "2026-12-03T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "05-tres-sinais-reels-morto",
+    "roteiro": "roteiros/lote-03/05-tres-sinais-reels-morto.json",
+    "quando": "2026-12-04T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "06-hashtag-nao-salva",
+    "roteiro": "roteiros/lote-03/06-hashtag-nao-salva.json",
+    "quando": "2026-12-05T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "07-reels-de-8-views",
+    "roteiro": "roteiros/lote-03/07-reels-de-8-views.json",
+    "quando": "2026-12-06T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "08-netflix-responde",
+    "roteiro": "roteiros/lote-03/08-netflix-responde.json",
+    "quando": "2026-12-07T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "09-post-bonito-atrapalha",
+    "roteiro": "roteiros/lote-03/09-post-bonito-atrapalha.json",
+    "quando": "2026-12-08T14:45:00.000Z",
+    "status": "agendado"
+  },
+  {
+    "slug": "10-tres-erros-ao-publicar",
+    "roteiro": "roteiros/lote-03/10-tres-erros-ao-publicar.json",
+    "quando": "2026-12-09T14:45:00.000Z",
+    "status": "agendado"
   }
 ]

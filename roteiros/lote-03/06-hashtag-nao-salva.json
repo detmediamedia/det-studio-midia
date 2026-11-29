@@ -1,0 +1,451 @@
+{
+  "slug": "06-hashtag-nao-salva",
+  "formato": "motion",
+  "modo": "viral",
+  "funil": "topo",
+  "titulo": "Hashtag é *endereço*, não motor",
+  "abertura": false,
+  "ritmo": 1.05,
+  "fundo": {
+    "tipo": "pixabay",
+    "busca": "night traffic lights blur",
+    "pixabay": {
+      "id": 10873,
+      "autor": "Life-Of-Vids",
+      "url": "https://pixabay.com/videos/id-10873/",
+      "vertical": false
+    },
+    "arquivo": "assets/clips/06-hashtag-nao-salva/cena-fundo.mp4"
+  },
+  "capitulos": [
+    {
+      "nome": "O mito",
+      "cenas": [
+        {
+          "fala": "[excited] Hashtag NÃO salva post fraco!",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Hashtag *NÃO* salva post fraco!"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Hashtag",
+              "inicio": 0.204,
+              "fim": 0.64
+            },
+            {
+              "w": "NÃO",
+              "inicio": 0.84,
+              "fim": 1.12
+            },
+            {
+              "w": "salva",
+              "inicio": 1.22,
+              "fim": 1.68
+            },
+            {
+              "w": "post",
+              "inicio": 1.744,
+              "fim": 2
+            },
+            {
+              "w": "fraco!",
+              "inicio": 2.053,
+              "fim": 2.48
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Trinta hashtags não seguram ninguém no vídeo.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "hand holding smartphone typing",
+              "pixabay": {
+                "id": 348444,
+                "autor": "JonathanSlatterMusic",
+                "url": "https://pixabay.com/videos/id-348444/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/06-hashtag-nao-salva/cena-02.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "trinta",
+            "pos": "topo-direita",
+            "atraso": 0.8
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Trinta",
+              "inicio": 2.947,
+              "fim": 3.2
+            },
+            {
+              "w": "hashtags",
+              "inicio": 3.271,
+              "fim": 3.84
+            },
+            {
+              "w": "não",
+              "inicio": 3.92,
+              "fim": 4.16
+            },
+            {
+              "w": "seguram",
+              "inicio": 4.2,
+              "fim": 4.56
+            },
+            {
+              "w": "ninguém",
+              "inicio": 4.6,
+              "fim": 4.96
+            },
+            {
+              "w": "no",
+              "inicio": 5.013,
+              "fim": 5.12
+            },
+            {
+              "w": "vídeo.",
+              "inicio": 5.173,
+              "fim": 5.84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O papel",
+      "cenas": [
+        {
+          "fala": "[confident] Hashtag diz onde o post mora. Não faz ele andar.",
+          "bloco": {
+            "tipo": "risco",
+            "texto": "Hashtag é motor.",
+            "troca": "Hashtag é endereço."
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Hashtag",
+              "inicio": 6.37,
+              "fim": 6.8
+            },
+            {
+              "w": "diz",
+              "inicio": 6.9,
+              "fim": 7.2
+            },
+            {
+              "w": "onde",
+              "inicio": 7.232,
+              "fim": 7.36
+            },
+            {
+              "w": "o",
+              "inicio": 7.4,
+              "fim": 7.44
+            },
+            {
+              "w": "post",
+              "inicio": 7.504,
+              "fim": 7.76
+            },
+            {
+              "w": "mora.",
+              "inicio": 7.82,
+              "fim": 8.36
+            },
+            {
+              "w": "Não",
+              "inicio": 8.43,
+              "fim": 8.64
+            },
+            {
+              "w": "faz",
+              "inicio": 8.74,
+              "fim": 9.04
+            },
+            {
+              "w": "ele",
+              "inicio": 9.08,
+              "fim": 9.2
+            },
+            {
+              "w": "andar.",
+              "inicio": 9.24,
+              "fim": 9.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "A pergunta",
+      "cenas": [
+        {
+          "fala": "[confident] Então o que faz andar?",
+          "bloco": {
+            "tipo": "gancho",
+            "texto": "Então o que faz *andar*?"
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Então",
+              "inicio": 10.45,
+              "fim": 10.56
+            },
+            {
+              "w": "o",
+              "inicio": 10.6,
+              "fim": 10.64
+            },
+            {
+              "w": "que",
+              "inicio": 10.66,
+              "fim": 10.72
+            },
+            {
+              "w": "faz",
+              "inicio": 10.78,
+              "fim": 10.96
+            },
+            {
+              "w": "andar?",
+              "inicio": 11,
+              "fim": 11.64
+            }
+          ]
+        },
+        {
+          "fala": "[confident] Gancho que para. Meio que segura. Fim que pede resposta.",
+          "bloco": {
+            "tipo": "cartoes",
+            "itens": [
+              {
+                "icone": "Zap",
+                "titulo": "Gancho que para",
+                "linha": "O dedo para no primeiro segundo."
+              },
+              {
+                "icone": "Timer",
+                "titulo": "Meio que segura",
+                "linha": "Uma ideia por cena."
+              },
+              {
+                "icone": "MessageCircle",
+                "titulo": "Fim que pede resposta",
+                "linha": "Uma pergunta, um pedido."
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Gancho",
+              "inicio": 12.13,
+              "fim": 12.4
+            },
+            {
+              "w": "que",
+              "inicio": 12.42,
+              "fim": 12.48
+            },
+            {
+              "w": "para.",
+              "inicio": 12.56,
+              "fim": 13.08
+            },
+            {
+              "w": "Meio",
+              "inicio": 13.147,
+              "fim": 13.36
+            },
+            {
+              "w": "que",
+              "inicio": 13.38,
+              "fim": 13.44
+            },
+            {
+              "w": "segura.",
+              "inicio": 13.5,
+              "fim": 14
+            },
+            {
+              "w": "Fim",
+              "inicio": 14.16,
+              "fim": 14.48
+            },
+            {
+              "w": "que",
+              "inicio": 14.5,
+              "fim": 14.56
+            },
+            {
+              "w": "pede",
+              "inicio": 14.66,
+              "fim": 15.28
+            },
+            {
+              "w": "resposta.",
+              "inicio": 15.316,
+              "fim": 15.601
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "O uso",
+      "cenas": [
+        {
+          "fala": "[confident] Use poucas e certeiras. O resto é peso.",
+          "bloco": {
+            "tipo": "telefone",
+            "visual": {
+              "tipo": "pixabay",
+              "busca": "minimal desk laptop smartphone",
+              "pixabay": {
+                "id": 232538,
+                "autor": "Darioguzben",
+                "url": "https://pixabay.com/videos/id-232538/",
+                "vertical": false
+              },
+              "arquivo": "assets/clips/06-hashtag-nao-salva/cena-06.mp4"
+            }
+          },
+          "adesivo": {
+            "texto": "poucas",
+            "pos": "base-esquerda",
+            "atraso": 1
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Use",
+              "inicio": 16.595,
+              "fim": 16.64
+            },
+            {
+              "w": "poucas",
+              "inicio": 16.7,
+              "fim": 17.12
+            },
+            {
+              "w": "e",
+              "inicio": 17.16,
+              "fim": 17.2
+            },
+            {
+              "w": "certeiras.",
+              "inicio": 17.264,
+              "fim": 17.761
+            },
+            {
+              "w": "O",
+              "inicio": 17.92,
+              "fim": 18.08
+            },
+            {
+              "w": "resto",
+              "inicio": 18.16,
+              "fim": 18.56
+            },
+            {
+              "w": "é",
+              "inicio": 18.6,
+              "fim": 18.64
+            },
+            {
+              "w": "peso.",
+              "inicio": 18.72,
+              "fim": 19.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fecho",
+      "cenas": [
+        {
+          "fala": "[confident] Hashtag não salva post fraco. Você ainda usa trinta? Confessa.",
+          "bloco": {
+            "tipo": "fecho",
+            "cta": "Confessa aqui",
+            "linha": "Engajamento orgânico com assinatura de luxo.",
+            "itens": [
+              {
+                "icone": "Filter",
+                "rotulo": "poucas e certeiras"
+              }
+            ]
+          },
+          "fala_tempos_globais": [
+            {
+              "w": "Hashtag",
+              "inicio": 20.13,
+              "fim": 20.64
+            },
+            {
+              "w": "não",
+              "inicio": 20.74,
+              "fim": 21.04
+            },
+            {
+              "w": "salva",
+              "inicio": 21.1,
+              "fim": 21.44
+            },
+            {
+              "w": "post",
+              "inicio": 21.52,
+              "fim": 21.84
+            },
+            {
+              "w": "fraco.",
+              "inicio": 21.893,
+              "fim": 22.68
+            },
+            {
+              "w": "Você",
+              "inicio": 22.768,
+              "fim": 23.12
+            },
+            {
+              "w": "ainda",
+              "inicio": 23.16,
+              "fim": 23.36
+            },
+            {
+              "w": "usa",
+              "inicio": 23.42,
+              "fim": 23.6
+            },
+            {
+              "w": "trinta?",
+              "inicio": 23.653,
+              "fim": 24.081
+            },
+            {
+              "w": "Confessa.",
+              "inicio": 24.224,
+              "fim": 25.28
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legenda": "Hashtag NÃO salva post fraco!\n\nHashtag diz onde o post mora. Não faz ele andar. O que faz andar é gancho que para, meio que segura e fim que pede resposta.\n\nUse poucas e certeiras. O resto é peso.\n\nVocê ainda usa trinta? Confessa.",
+  "hashtags": [
+    "#hashtags",
+    "#instagram",
+    "#marketingorganico",
+    "#dicasdeinstagram",
+    "#detmedia"
+  ],
+  "narracao": {
+    "arquivo": "assets/voz/06-hashtag-nao-salva/narracao.mp3",
+    "duracao": 25.28
+  }
+}
