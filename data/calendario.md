@@ -26,7 +26,7 @@ Status: ideia → roteiro → preview → pronto → agendado → postado
 | 2026-11-22 11:45 | dom | motion | topo | Salvamento × curtida (refeito em motion; a versão de cartelas saiu em 13/11) | postado | roteiros/lote-02/01-salvamento-e-intencao.json | https://www.instagram.com/reel/DgDHwfTDzWf/
 | 2026-11-23 11:45 | seg | motion | topo | Falar com alguém (refeito em motion; a versão de cartelas saiu em 14/11) | postado | roteiros/lote-02/02-quem-fala-com-todos.json | https://www.instagram.com/reel/DgFoN6FDuu2/
 | 2026-11-30 11:45 | seg | motion viral | topo | Bastidor · "Nosso primeiro Reels: 259 views. Depois, 8." | agendado | roteiros/lote-03/01-numeros-reais.json | https://www.instagram.com/reel/DgXr_jCTCuG/
-| 2026-12-01 11:45 | ter | motion viral | topo | Calendário · "Dezembro NÃO é mês de sumir!" | agendado | roteiros/lote-03/02-dezembro-nao-some.json |
+| 2026-12-01 11:45 | ter | motion viral | topo | Calendário · "Dezembro NÃO é mês de sumir!" | agendado | roteiros/lote-03/02-dezembro-nao-some.json | https://www.instagram.com/reel/DgaabBfhxdf/
 | 2026-12-02 11:45 | qua | motion viral | topo | Polêmica · "PARE de pedir para seguirem você!" | agendado | roteiros/lote-03/03-pare-de-pedir-seguir.json |
 | 2026-12-03 11:45 | qui | motion viral | topo | Reação (Duolingo) · "Uma coruja tem mais personalidade que a sua marca." | agendado | roteiros/lote-03/04-coruja-personalidade.json |
 | 2026-12-04 11:45 | sex | motion viral | topo | Lista de 3 · "3 sinais de que seu Reels morreu." | agendado | roteiros/lote-03/05-tres-sinais-reels-morto.json |
