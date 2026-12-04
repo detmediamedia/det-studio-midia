@@ -29,7 +29,7 @@ Status: ideia → roteiro → preview → pronto → agendado → postado
 | 2026-12-01 11:45 | ter | motion viral | topo | Calendário · "Dezembro NÃO é mês de sumir!" | agendado | roteiros/lote-03/02-dezembro-nao-some.json | https://www.instagram.com/reel/DgaabBfhxdf/
 | 2026-12-02 11:45 | qua | motion viral | topo | Polêmica · "PARE de pedir para seguirem você!" | agendado | roteiros/lote-03/03-pare-de-pedir-seguir.json | https://www.instagram.com/reel/Dgc_qC-sOwv/
 | 2026-12-03 11:45 | qui | motion viral | topo | Reação (Duolingo) · "Uma coruja tem mais personalidade que a sua marca." | agendado | roteiros/lote-03/04-coruja-personalidade.json | https://www.instagram.com/reel/DgfdYPKBO7n/
-| 2026-12-04 11:45 | sex | motion viral | topo | Lista de 3 · "3 sinais de que seu Reels morreu." | agendado | roteiros/lote-03/05-tres-sinais-reels-morto.json |
+| 2026-12-04 11:45 | sex | motion viral | topo | Lista de 3 · "3 sinais de que seu Reels morreu." | agendado | roteiros/lote-03/05-tres-sinais-reels-morto.json | https://www.instagram.com/reel/Dgh_dCdO6VJ/
 | 2026-12-05 11:45 | sáb | motion viral | topo | Polêmica · "Hashtag NÃO salva post fraco!" | agendado | roteiros/lote-03/06-hashtag-nao-salva.json |
 | 2026-12-06 11:45 | dom | motion viral | topo | Bastidor · "Nosso pior Reels fez 8 views. Aprendemos mais com ele." | agendado | roteiros/lote-03/07-reels-de-8-views.json |
 | 2026-12-07 11:45 | seg | motion viral | topo | Reação (Netflix Brasil) · "A Netflix responde comentário. Você não." | agendado | roteiros/lote-03/08-netflix-responde.json |
