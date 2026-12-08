@@ -32,7 +32,7 @@ Status: ideia → roteiro → preview → pronto → agendado → postado
 | 2026-12-04 11:45 | sex | motion viral | topo | Lista de 3 · "3 sinais de que seu Reels morreu." | agendado | roteiros/lote-03/05-tres-sinais-reels-morto.json | https://www.instagram.com/reel/Dgh_dCdO6VJ/
 | 2026-12-05 11:45 | sáb | motion viral | topo | Polêmica · "Hashtag NÃO salva post fraco!" | agendado | roteiros/lote-03/06-hashtag-nao-salva.json | https://www.instagram.com/reel/DgkmpD8x2e6/
 | 2026-12-06 11:45 | dom | motion viral | topo | Bastidor · "Nosso pior Reels fez 8 views. Aprendemos mais com ele." | agendado | roteiros/lote-03/07-reels-de-8-views.json | https://www.instagram.com/reel/DgnwX7ytVI1/
-| 2026-12-07 11:45 | seg | motion viral | topo | Reação (Netflix Brasil) · "A Netflix responde comentário. Você não." | agendado | roteiros/lote-03/08-netflix-responde.json |
+| 2026-12-07 11:45 | seg | motion viral | topo | Reação (Netflix Brasil) · "A Netflix responde comentário. Você não." | agendado | roteiros/lote-03/08-netflix-responde.json | https://www.instagram.com/reel/Dgq1-6GTpcl/
 | 2026-12-08 11:45 | ter | motion viral | topo | Polêmica · "Seu post bonito está te atrapalhando." | agendado | roteiros/lote-03/09-post-bonito-atrapalha.json |
 | 2026-12-09 11:45 | qua | motion viral | topo | Lista de 3 · "Você aperta publicar e erra 3 coisas." | agendado | roteiros/lote-03/10-tres-erros-ao-publicar.json |
 | a definir | — | animação | topo | Rosto e pessoas na marca · "Pessoas seguem pessoas. Não logotipos." | ideia | — |
